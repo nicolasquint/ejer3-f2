@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Pesos a Dólares</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Conversor de Pesos a Dólares</h1>
+
+  <div class="container">
+    <label for="pesos">Monto en Pesos (ARS):</label>
+    <input type="number" id="pesos" placeholder="Ingrese monto en pesos">
+
+    <label for="cotizacion">Cotización Dólar Blue:</label>
+    <input type="number" id="cotizacion" step="0.01">
+
+    <div class="checkbox-container">
+      <input type="checkbox" id="autoUpdate">
+      <label for="autoUpdate">Actualizar cotización automáticamente</label>
+    </div>
+
+    <p id="resultado">Resultado en USD: $0</p>
+    <p id="ultima-actualizacion"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
